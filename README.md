@@ -22,7 +22,7 @@ Versão de fã, feita do zero para o Commodore 64, da aventura gráfica de 1982 
 
 ## Download
 
-Baixe o `kabulspy-c64-1.2.2.zip` em **[Releases](../../releases/latest)**. O pacote traz:
+Baixe o `kabulspy-c64-1.2.2.zip` em **[Releases](../../releases/latest)** ou na página do jogo no **[itch.io](https://asapreta.itch.io/kabul-spy-commodore-64)**. O pacote traz:
 
 | Arquivo | Para quê |
 |---|---|
@@ -46,6 +46,8 @@ e, quando o jogo pedir "Insira o disco N", troque para o lado N e aperte uma tec
 
 Depois da missão, aperte **I** para ver o resumo dos comandos ou **J** para jogar. `SALVAR` e `RESTAURAR` gravam e recuperam a partida; RUN/STOP liga e desliga o som. Testado no VICE (PAL e NTSC, 1541, 1541-II e Epyx FastLoad).
 
+**Travou?** Digite AJUDA no jogo: em muitos lugares ele dá uma pista. Se ainda assim não sair do lugar, deixe um comentário na [página do itch.io](https://asapreta.itch.io/kabul-spy-commodore-64) pedindo a dica, ou a solução completa se preferir.
+
 ## Créditos
 
 Direção de arte e roteiro da edição estendida: André. Telas desenhadas com o ChatGPT. Programação, música e efeitos: Claude (Anthropic).
@@ -57,4 +59,4 @@ Kabul Spy © 1982 Sirius Software, Inc. (jogo original de Tim Wilson). Esta é u
 
 ### English
 
-A fan-made, from-scratch Commodore 64 version of Tim Wilson's 1982 Apple II graphic adventure *Kabul Spy*: 115 locations with new multicolor screens, new scenes and puzzles, three endings, SID music and a 1541 fast loader. **The game text is in Portuguese.** Download the ZIP from [Releases](../../releases/latest); in VICE, just drag `kabulspy.d81` onto the window. Non-profit fan project.
+A fan-made, from-scratch Commodore 64 version of Tim Wilson's 1982 Apple II graphic adventure *Kabul Spy*: 115 locations with new multicolor screens, new scenes and puzzles, three endings, SID music and a 1541 fast loader. **The game text is in Portuguese.** Download the ZIP from [Releases](../../releases/latest) or [itch.io](https://asapreta.itch.io/kabul-spy-commodore-64); in VICE, just drag `kabulspy.d81` onto the window. Non-profit fan project.
