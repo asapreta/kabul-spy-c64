@@ -1,0 +1,44 @@
+KABUL SPY C64 - Edição Estendida - avisos de licença
+=====================================================
+
+Kabul Spy (c) 1982 Sirius Software, Inc. (jogo original de Tim Wilson para o Apple II).
+Esta é uma versão de fã, não oficial e sem fins lucrativos.
+
+Créditos e licenças de terceiros
+
+Os disquetes 1541 do Kabul Spy C64 usam o carregador **Bitfire**:
+
+    Bitfire — Copyright (c) 2021, Tobias Bindhammer. All rights reserved.
+
+    Redistribution and use in source and binary forms, with or without modification, are permitted
+    provided that the following conditions are met:
+    1. Redistributions of source code must retain the above copyright notice, this list of conditions
+       and the following disclaimer.
+    2. Redistributions in binary form must reproduce the above copyright notice, this list of conditions
+       and the following disclaimer in the documentation and/or other materials provided with the
+       distribution.
+    3. Neither the name of the copyright holder nor the names of its contributors may be used to endorse
+       or promote products derived from this software without specific prior written permission.
+
+    THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS "AS IS" AND ANY EXPRESS OR
+    IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND
+    FITNESS FOR A PARTICULAR PURPOSE ARE DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT HOLDER OR
+    CONTRIBUTORS BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL
+    DAMAGES (INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE,
+    DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY THEORY OF LIABILITY, WHETHER
+    IN CONTRACT, STRICT LIABILITY, OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF
+    THE USE OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
+
+As telas são compactadas com o **dali** (parte do Bitfire), que usa o **salvador** de Emmanuel Marty
+(licença zlib), um compactador compatível com o formato ZX0 de Einar Saukas.
+
+Na tela de título, a última linha mostra "Bitfire (c) T.Bindhammer" com a fonte do jogo.
+
+Este aviso deve acompanhar o jogo quando ele for distribuído (por exemplo, num arquivo LEIA-ME junto
+dos .d64).
+
+#Música: rotina de tocar do GoatTracker 2
+A música e os efeitos tocam pela rotina do GoatTracker 2 (Lasse Öörni, Cadaver / Covert BitOps),
+empacotada em cada banco pelo `gt2reloc`. O editor GoatTracker é GPL, mas o fonte da rotina diz:
+"This playroutine source code does not fall under the GPL license! Use it, or song binaries created
+from it freely for any purpose, commercial or noncommercial." As composições são do Claude, para este jogo.
