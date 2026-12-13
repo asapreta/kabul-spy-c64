@@ -50,7 +50,7 @@ Depois da missão, aperte **I** para ver o resumo dos comandos ou **J** para jog
 
 ## Créditos
 
-Direção de arte e roteiro da edição estendida: André. Telas desenhadas com o ChatGPT. Programação, música e efeitos: Claude (Anthropic).
+Direção de arte e roteiro da edição estendida: asapreta. Telas desenhadas com o ChatGPT. Programação, música e efeitos: Claude (Anthropic).
 Carregador Bitfire © Tobias Bindhammer (BSD-3); compressão dali/salvador (Emmanuel Marty, zlib); rotina de música do GoatTracker 2 (Lasse Öörni). Avisos completos em [LICENCAS.txt](LICENCAS.txt).
 
 Kabul Spy © 1982 Sirius Software, Inc. (jogo original de Tim Wilson). Esta é uma versão de fã, não oficial e sem fins lucrativos.
