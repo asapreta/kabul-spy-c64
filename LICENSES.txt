@@ -1,0 +1,44 @@
+KABUL SPY C64 - Extended Edition - license notices
+==================================================
+
+Kabul Spy (c) 1982 Sirius Software, Inc. (original Apple II game by Tim Wilson).
+This is a fan-made, unofficial, non-profit version.
+
+Loader: Bitfire
+---------------
+The 1541 disks of Kabul Spy C64 use the Bitfire loader:
+
+    Bitfire — Copyright (c) 2021, Tobias Bindhammer. All rights reserved.
+
+    Redistribution and use in source and binary forms, with or without modification, are permitted
+    provided that the following conditions are met:
+    1. Redistributions of source code must retain the above copyright notice, this list of conditions
+       and the following disclaimer.
+    2. Redistributions in binary form must reproduce the above copyright notice, this list of conditions
+       and the following disclaimer in the documentation and/or other materials provided with the
+       distribution.
+    3. Neither the name of the copyright holder nor the names of its contributors may be used to endorse
+       or promote products derived from this software without specific prior written permission.
+
+    THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS "AS IS" AND ANY EXPRESS OR
+    IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND
+    FITNESS FOR A PARTICULAR PURPOSE ARE DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT HOLDER OR
+    CONTRIBUTORS BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL
+    DAMAGES (INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE,
+    DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY THEORY OF LIABILITY, WHETHER
+    IN CONTRACT, STRICT LIABILITY, OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF
+    THE USE OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
+
+Compression: dali, salvador, ZX0
+--------------------------------
+The screens are compressed with dali (part of Bitfire), which uses salvador by Emmanuel Marty (zlib license),
+a compressor compatible with the ZX0 format by Einar Saukas.
+
+Music: GoatTracker 2 playroutine
+--------------------------------
+The music and sound effects are played by the GoatTracker 2 playroutine (Lasse Oorni, Cadaver / Covert BitOps),
+packed with gt2reloc. The GoatTracker editor is under the GPL, but the source of the playroutine says:
+"This playroutine source code does not fall under the GPL license! Use it, or song binaries created
+from it freely for any purpose, commercial or noncommercial." The tunes were composed by Claude for this game.
+
+These notices must accompany the game whenever it is distributed.
